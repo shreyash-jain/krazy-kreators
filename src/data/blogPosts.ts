@@ -15,6 +15,20 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    id: 90,
+    title: "Low MOQ Clothing Manufacturers: The Best Choice for Emerging Fashion Brands",
+    excerpt:
+      "Low MOQ clothing manufacturers let a new label test designs with less stock and less cash. The catch is knowing what the minimum counts, what the smaller run costs per piece and when it is time to order more.",
+    category: "manufacturing",
+    author: "Krazy Kreators Team",
+    date: "December 4, 2026",
+    readTime: "6 min read",
+    image: "/blog/low-moq-clothing-manufacturers-hero.jpg",
+    slug: "low-moq-clothing-manufacturers",
+    readers: 0,
+    likes: 0,
+  },
+  {
     id: 88,
     title: "Small Batch vs. Mass Production: Why Zero MOQ Is the Future of Fashion",
     excerpt:
