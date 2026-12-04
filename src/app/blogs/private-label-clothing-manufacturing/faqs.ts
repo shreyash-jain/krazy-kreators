@@ -1,0 +1,7 @@
+export const FAQS: { q: string; a: string }[] = [
+    { q: "What is the difference between private label and white label clothing?", a: "White label is usually one ready-made product sold to many sellers who add their own branding. Private label normally gives you more say over fabric, colour, trims or fit. Suppliers blur the two, so ask exactly what you can change." },
+    { q: "Is private label clothing profitable?", a: "It can be, but nothing about the model guarantees it. Profit depends on the full landed cost, the price your buyer accepts, return rates and how much stock sells without a markdown." },
+    { q: "Can I put my own logo on manufactured clothing?", a: "Yes, if the manufacturer offers branding and you have the right to use the logo. Search for conflicting trademarks first, and keep the required fiber, origin and company details on the label." },
+    { q: "Do private label manufacturers have minimum order quantities?", a: "Many do. Minimums can apply per style, colour or fabric, and customisation tends to raise them. Get the figure in writing for your exact product." },
+    { q: "How long does private label clothing production take?", a: "It depends on the base, the changes and the factory calendar. Our earlier comparison put private label at roughly 3 to 5 weeks, against 14 to 26 for a first custom style. Treat that as a planning range and confirm dates with your manufacturer." },
+];
