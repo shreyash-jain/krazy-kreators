@@ -14,6 +14,19 @@ export type BlogPostMeta = {
 };
 
 export const blogPosts: BlogPostMeta[] = [
+    {
+        id: 93,
+        title: "Custom Clothing Manufacturing: From Tech Pack to Finished Garment",
+        excerpt: "How a clothing idea becomes a production-ready garment: the brief, the tech pack, sampling, fit approval, bulk quality control and delivery, with what to sign off at each step.",
+        category: "Manufacturing",
+        author: "Krazy Kreators Team",
+        date: "December 4, 2026",
+        readTime: "6 min read",
+        image: "/blog/custom-clothing-manufacturing-tech-pack-to-garment-hero.jpg",
+        slug: "custom-clothing-manufacturing-tech-pack-to-garment",
+        readers: 0,
+        likes: 0,
+    },
   {
     id: 88,
     title: "Small Batch vs. Mass Production: Why Zero MOQ Is the Future of Fashion",
