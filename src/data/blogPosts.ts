@@ -15,6 +15,19 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    id: 91,
+    title: "Private Label Clothing Manufacturing: How to Build Your Own Fashion Brand",
+    excerpt: "Private label clothing manufacturing puts your name on garments a partner makes, with no factory to build. How the process works, what you can customise, what the label legally has to say and what to sign off before bulk.",
+    category: "manufacturing",
+    author: "Krazy Kreators Team",
+    date: "December 4, 2026",
+    readTime: "7 min read",
+    image: "/blog/private-label-clothing-manufacturing-hero.jpg",
+    slug: "private-label-clothing-manufacturing",
+    readers: 0,
+    likes: 0,
+  },
+  {
     id: 88,
     title: "Small Batch vs. Mass Production: Why Zero MOQ Is the Future of Fashion",
     excerpt:
