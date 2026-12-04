@@ -15,6 +15,20 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    id: 89,
+    title: "How to Start a Clothing Brand in 2027: A Complete Guide for Fashion Entrepreneurs",
+    excerpt:
+      "Learning how to start a clothing brand for 2027 means making a run of decisions in the right order: customer, niche, identity, first collection, manufacturer, samples, costing and launch. Includes a worked 300-shirt example showing how many you must sell to get your cash back, plus a launch checklist.",
+    category: "business",
+    author: "Krazy Kreators Team",
+    date: "December 4, 2026",
+    readTime: "7 min read",
+    image: "/blog/how-to-start-a-clothing-brand-2027-hero.jpg",
+    slug: "how-to-start-a-clothing-brand-2027",
+    readers: 0,
+    likes: 0,
+  },
+  {
     id: 88,
     title: "Small Batch vs. Mass Production: Why Zero MOQ Is the Future of Fashion",
     excerpt:
