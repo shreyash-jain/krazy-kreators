@@ -14,6 +14,19 @@ export type BlogPostMeta = {
 };
 
 export const blogPosts: BlogPostMeta[] = [
+    {
+        id: 92,
+        title: "Quiet Luxury Fashion 2027: Creating Premium Clothing Without Loud Logos",
+        excerpt: "The runway has moved to colour. Quiet luxury still works as a product standard: how to choose fabric, fit, finishing and a palette, plan a capsule and manufacture it consistently.",
+        category: "Manufacturing",
+        author: "Krazy Kreators Team",
+        date: "December 4, 2026",
+        readTime: "7 min read",
+        image: "/blog/quiet-luxury-fashion-2027-hero.jpg",
+        slug: "quiet-luxury-fashion-2027",
+        readers: 0,
+        likes: 0,
+    },
   {
     id: 89,
     title: "How to Start a Clothing Brand in 2027: A Complete Guide for Fashion Entrepreneurs",
