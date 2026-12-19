@@ -15,6 +15,19 @@ export type BlogPostMeta = {
 
 export const blogPosts: BlogPostMeta[] = [
     {
+        id: 93,
+        title: "Custom Clothing Manufacturing: From Tech Pack to Finished Garment",
+        excerpt: "How a clothing idea becomes a production-ready garment: the brief, the tech pack, sampling, fit approval, bulk quality control and delivery, with what to sign off at each step.",
+        category: "Manufacturing",
+        author: "Krazy Kreators Team",
+        date: "December 4, 2026",
+        readTime: "6 min read",
+        image: "/blog/custom-clothing-manufacturing-tech-pack-to-garment-hero.jpg",
+        slug: "custom-clothing-manufacturing-tech-pack-to-garment",
+        readers: 0,
+        likes: 0,
+    },
+    {
         id: 92,
         title: "Quiet Luxury Fashion 2027: Creating Premium Clothing Without Loud Logos",
         excerpt: "The runway has moved to colour. Quiet luxury still works as a product standard: how to choose fabric, fit, finishing and a palette, plan a capsule and manufacture it consistently.",
